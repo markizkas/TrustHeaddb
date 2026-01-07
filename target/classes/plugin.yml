@@ -1,0 +1,9 @@
+name: TrustHeaddb
+version: 1.0
+main: fun.lonix.trustheaddb.TrustHeaddb
+api-version: 1.16
+author: Lonix
+commands:
+  hdb:
+    description: Заглавная команда TrustHeaddb
+    aliases: [thdb]

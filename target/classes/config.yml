@@ -1,0 +1,23 @@
+settings:
+  title: "&8База голов: %category%"
+  prefix: "&b&lTrustHead &8» "
+
+categories:
+  food:
+    display_name: "&6Еда"
+    heads:
+      burger:
+        name: "&eБургер"
+        texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YxODZiMDQ5ZDg4ZTk2MmQyNGE4NDNhYTNhNTVkM2E2ZTkwNTkzOWFmYzBhNDQwMzMzYWEzZmNlMDE1M2NmMCJ9fX0="
+      apple:
+        name: "&cЯблоко"
+        texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTA3MWFiNGY2M2I0MmIwYWY0MWMyMGJlZjU3NjEyZTAwNThmY2ZhZGViN2NlN2M0ZTFmN2RlMjk4YzA1MTU0YSJ9fX0="
+        burger:
+          name: "&eПасхалька"
+          texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMThjNzRlNmQzMGJlZjZkMWQwYzc2OGRmYmUyN2Y1NzQ5ZWRjMDQzZGRiMjg2MDdlZDNlOGE5YTA1YTAxYzBmMiJ9fX0="
+  blocks:
+    display_name: "&9Блоки"
+    heads:
+      lucky_block:
+        name: "&6Лаки Блок"
+        texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDM4MjM2N2U2Mjk3YTc2NDhlYWI4YjdlZTdiOGNkOGFjNzI3ZjNiMTI0MDlhNGVjNWEyMmZkNTJjNjQxIn19fQ=="

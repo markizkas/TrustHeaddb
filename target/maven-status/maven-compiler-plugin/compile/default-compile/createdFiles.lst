@@ -1,0 +1,5 @@
+fun\lonix\trustheaddb\commands\HeadTabCompleter.class
+fun\lonix\trustheaddb\commands\HeadCommand.class
+fun\lonix\trustheaddb\utils\SkullUtils.class
+fun\lonix\trustheaddb\utils\MenuListener.class
+fun\lonix\trustheaddb\TrustHeaddb.class
